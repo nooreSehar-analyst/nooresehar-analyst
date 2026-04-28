@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi there, I'm Noor e Sehar! 👋
 
-<!--
-**nooreSehar-analyst/nooresehar-analyst** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 📊 Financial Data Analyst | Financial Modeling & Forecasting Specialist
 
-Here are some ideas to get you started:
+I am a **Financial Mathematics** graduate passionate about turning financial data into actionable insights. My focus is on building robust financial models, budgeting, and forecasting to drive better business decisions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Professional Toolkit
+- **Analysis:** Financial Data Analysis, Budgeting, & Forecasting
+- **Modeling:** Financial Modeling, Risk Management
+- **Technical Skills:** Python, Advanced Excel, SQL
+- **Accounting:** Financial & Cost Accounting
+
+---
+
+### 🌱 Current Focus
+- 📈 Enhancing my skills in **Financial Computer Simulation**.
+- 🐍 Building a portfolio of **Python-driven financial projects**.
+- 📉 Documenting my learning journey in trading and market analysis.
+
+---
+
+*"Precision in numbers, clarity in strategy."*
